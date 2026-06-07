@@ -1,0 +1,219 @@
+body {
+    background-color: rgb(216, 212, 212);
+}
+/* Card 1 */
+.card1 {
+    height: 545px;
+    background-color: #000000;
+    border-radius: 32px;
+    display: flex;
+    align-items: center;
+    padding: 40px;
+    gap: 53px;
+}
+
+.badge1 {
+    width: fit-content;
+    border-radius: 8px;
+    background-color: #191919;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: #FFFFFF;
+
+    padding-right: 16px;
+    padding-left: 16px;
+
+    margin-bottom: 48.44px;
+}
+
+.episode1 {
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 27px;
+    color: #118DA8;
+    margin-bottom: 18px;
+}
+
+.title1 {
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 70.4px;
+    color: #FFFFFF;
+    letter-spacing: 2.56px;
+    margin-bottom: 18px;
+    
+
+}
+
+.subtitle1 {
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 33px;
+    color: #ffffffc7;
+    margin-bottom: 18px;
+
+}
+
+.btn1 {
+    background-color: #118DA8;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 27px;
+    color: #FFFFFF;
+    border-radius: 8px;
+    border: none;
+    padding: 12px 20px 12px 15px;
+
+}
+
+/* Card 2 */
+
+.card2 {
+    background-color: #E1EDE6;
+    padding: 20px 20px 30px 20px;
+    width: fit-content;
+
+}
+
+.pic2 {
+    margin-bottom: 15px;
+}
+
+.author2 {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #86928B;
+    margin-bottom: 10px;
+}
+
+.title2 {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 100%;
+    color: #2C2D35;
+    margin-bottom: 10px;
+}
+
+.materials2 {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 100%;
+    color: #2C2D35;
+    margin-bottom: 30px;
+}
+    
+.price2 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 100%;
+    color: #598D66;
+    margin-bottom: 10px;
+}
+
+.btn2 {
+    background-color: transparent;
+    border: 1px solid #598D66;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    padding: 14.5px 81.5px 14.5px 81.5px;
+    color: #598D66;  
+}
+
+/* Card 3 */
+.card3 {
+    width: 380px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid #F2F6FA;
+    gap: 24px;
+}
+
+.card3-block1 {
+    gap: 12px;
+    padding: 50px 89px 24px 44px;
+
+}
+
+.title3 {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 143%;
+    color: #2E363E;
+}
+.description3 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: #2E363E;
+}
+.card3-block2 {
+    padding-bottom: 50px;
+    padding-right: 173px;
+    padding-left: 44px;
+    gap: 14px; /* тут почему то он не срабатывает */
+}
+
+.price3 {
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 150%;
+    color: #2E363E;
+    margin-bottom: 14px;
+}
+
+.btn3 {
+    background-color: #FED84C;
+    border: none;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 152%;
+    color: #2E363E; 
+    padding: 20px 40px 20px 40px;
+    border-radius: 8px; 
+}
+
+/* Card 4 */
+
+.card4 {
+    width: 330px;
+    background-color: #0C0B15;
+    border-radius: 15px;
+    padding: 25px; 
+}
+.card4-block {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 18.3px;
+}
+.title4 {
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 27px;
+    color: #FFFFFF;
+    margin-bottom: 24.37px;
+}
+.name4 {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    color: #809FB8;
+    margin-bottom: 26.63px;
+}
+.description4 {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 21px;
+    color: #809FB8;
+    margin-bottom: 26.63px;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 30px;
+}
